@@ -17,7 +17,6 @@
 
 
 
-- 🌱 Mainly working with performance issues
 - 📫 How to reach me at **tientt1938@gmail.com**
 
 
