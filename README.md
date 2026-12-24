@@ -1,15 +1,6 @@
 <h1 align="center">Hi 👋, I'm Truong Tran Tien</h1>
 <h3 align="center">I am a Software Engineer, but I see myself as a problem solver</h3>
 
-<div align="left">
-  <a href="https://app.daily.dev/Natton1011" target="_blank">
-    <img
-      width="256"
-      align="right"
-      src="https://github.com/TienTruong2000/TienTruong2000/blob/main/devcard.svg"
-    />
-  </a>
-</div>
 
 
 
